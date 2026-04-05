@@ -1,0 +1,24 @@
+# Watch and deployment scripts
+watch-deploy.ps1
+
+# Context and documentation
+.context/
+
+# Dependencies
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+
+# Environment
+.env
+.env.local

@@ -1,0 +1,17 @@
+{
+  "QUICK_SHOW": {
+    "BrowserTitle": "Quick Show",
+    "PopoutTitle": "Image",
+    "Show": "Show",
+    "ShowToPlayers": "Show image to players",
+    "Shown": "Showing \"{name}\" to players.",
+    "Back": "Back",
+    "Up": "Parent folder",
+    "Root": "Root",
+    "Search": "Filter images…",
+    "Favorites": "Favorites",
+    "AddFavorite": "Add current folder to favorites",
+    "RemoveFavorite": "Remove from favorites",
+    "Empty": "No images or folders found here."
+  }
+}

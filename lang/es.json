@@ -1,0 +1,17 @@
+{
+  "QUICK_SHOW": {
+    "BrowserTitle": "Quick Show",
+    "PopoutTitle": "Imagen",
+    "Show": "Mostrar",
+    "ShowToPlayers": "Mostrar imagen a los jugadores",
+    "Shown": "Mostrando \"{name}\" a los jugadores.",
+    "Back": "Atrás",
+    "Up": "Carpeta superior",
+    "Root": "Raíz",
+    "Search": "Filtrar imágenes…",
+    "Favorites": "Favoritos",
+    "AddFavorite": "Añadir carpeta actual a favoritos",
+    "RemoveFavorite": "Quitar de favoritos",
+    "Empty": "No se encontraron imágenes ni carpetas aquí."
+  }
+}

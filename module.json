@@ -1,0 +1,37 @@
+{
+  "id": "quick-show",
+  "title": "Quick Show",
+  "description": "Quickly browse and show images to your players, from a file browser or directly from journal entries.",
+  "version": "1.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "DM Tools"
+    }
+  ],
+  "url": "https://github.com/BorjaUmpierrezMayor/Quick-Show-FoundryVTT",
+  "manifest": "https://github.com/BorjaUmpierrezMayor/Quick-Show-FoundryVTT/raw/main/module.json",
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/quick-show.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    }
+  ],
+  "socket": true
+}

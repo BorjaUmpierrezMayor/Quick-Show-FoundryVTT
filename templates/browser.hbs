@@ -1,0 +1,65 @@
+<div class="qs-browser-wrapper">
+
+  {{!-- Toolbar --}}
+  <div class="qs-toolbar">
+    <button type="button" class="qs-go-back" title="{{localize 'QUICK_SHOW.Back'}}"><i class="fas fa-arrow-left"></i></button>
+    <button type="button" class="qs-go-up" title="{{localize 'QUICK_SHOW.Up'}}"><i class="fas fa-level-up-alt"></i></button>
+    <button type="button" class="qs-go-root" title="{{localize 'QUICK_SHOW.Root'}}"><i class="fas fa-home"></i></button>
+    <input type="text" class="qs-path-input" value="{{currentPath}}" placeholder="/" />
+    <button type="button" class="qs-fav-add" title="{{localize 'QUICK_SHOW.AddFavorite'}}"><i class="fas fa-star"></i></button>
+  </div>
+
+  {{!-- Search --}}
+  <div class="qs-search-bar">
+    <i class="fas fa-search"></i>
+    <input type="text" class="qs-search" placeholder="{{localize 'QUICK_SHOW.Search'}}" />
+  </div>
+
+  {{!-- Favorites --}}
+  {{#if hasFavorites}}
+  <div class="qs-favorites">
+    <label><i class="fas fa-star"></i> {{localize "QUICK_SHOW.Favorites"}}</label>
+    <div class="qs-fav-list">
+      {{#each favorites}}
+      <div class="qs-fav-item">
+        <a class="qs-fav-go" data-path="{{this}}"><i class="fas fa-folder"></i> {{this}}</a>
+        <button type="button" class="qs-fav-remove" data-path="{{this}}" title="{{localize 'QUICK_SHOW.RemoveFavorite'}}"><i class="fas fa-times"></i></button>
+      </div>
+      {{/each}}
+    </div>
+  </div>
+  {{/if}}
+
+  {{!-- File listing --}}
+  <div class="qs-file-list">
+
+    {{!-- Directories --}}
+    {{#each dirs}}
+    <div class="qs-folder" data-path="{{this.path}}" data-name="{{this.name}}">
+      <i class="fas fa-folder fa-2x"></i>
+      <span class="qs-name">{{this.name}}</span>
+    </div>
+    {{/each}}
+
+    {{!-- Image files --}}
+    {{#each files}}
+    <div class="qs-file" data-path="{{this.path}}" data-name="{{this.name}}">
+      <div class="qs-thumb-wrapper">
+        <img class="qs-file-thumb" src="{{this.thumb}}" loading="lazy" alt="{{this.name}}" />
+        <button type="button" class="qs-show-btn" title="{{localize 'QUICK_SHOW.Show'}}">
+          <i class="fas fa-eye"></i> {{localize "QUICK_SHOW.Show"}}
+        </button>
+      </div>
+      <span class="qs-name" title="{{this.name}}">{{this.name}}</span>
+    </div>
+    {{/each}}
+
+    {{!-- Empty state --}}
+    {{#unless files.length}}
+    {{#unless dirs.length}}
+    <p class="qs-empty">{{localize "QUICK_SHOW.Empty"}}</p>
+    {{/unless}}
+    {{/unless}}
+
+  </div>
+</div>
